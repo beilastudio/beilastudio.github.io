@@ -1,0 +1,39 @@
+:root {
+  --fondo: #ffd2a1;
+  --tarjeta: #fff7ec;
+  --tinta: #123f49;
+  --suave: #3a6670;
+  --rosa: #e8317a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+.tarjeta {
+  background: var(--tarjeta);
+  border-radius: 24px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+.juego { display: flex; gap: 20px; align-items: center; }
+.juego img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+h1, h2 { line-height: 1.2; margin: 0 0 8px; }
+h1 { font-size: 34px; }
+h2 { font-size: 22px; margin-top: 24px; }
+p { margin: 0 0 12px; }
+.estudio { color: var(--suave); font-weight: 600; letter-spacing: 0.04em; margin-bottom: 24px; }
+a { color: var(--rosa); }
+ul { padding-left: 22px; margin: 0 0 12px; }
+footer { color: var(--suave); font-size: 15px; text-align: center; }
+@media (max-width: 480px) {
+  .juego { flex-direction: column; align-items: flex-start; }
+  h1 { font-size: 28px; }
+}
